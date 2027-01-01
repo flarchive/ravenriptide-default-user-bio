@@ -1,0 +1,21 @@
+{
+    "name": "ravenriptide/default-user-bio",
+    "description": "Tiny private extension for the Second Chance Pub RP forum that populates user bios with the default Quick Character Reference template.",
+    "type": "flarum-extension",
+    "license": "MIT",
+    "require": {
+        "flarum/core": "^1.8 || ^2.0",
+        "fof/user-bio": "*"
+    },
+    "extra": {
+        "flarum-extension": {
+            "title": "Default User Bio",
+            "category": "feature",
+            "icon": {
+                "name": "fas fa-id-card",
+                "backgroundColor": "#4f6d8f",
+                "color": "#ffffff"
+            }
+        }
+    }
+}
