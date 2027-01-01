@@ -2,13 +2,14 @@
 
 > **Read-only archive of released versions of ravenriptide/default-user-bio.** Not for installation: use [Packagist](https://packagist.org/packages/ravenriptide/default-user-bio) or the [upstream repository](https://github.com/RavenRiptide/default-user-bio).
 
-**0** versions archived · Latest: [`v1.0.1`](https://github.com/flarchive/ravenriptide-default-user-bio/tree/archive/v1.0.1) · License: `MIT` · Flarum: `^1.8 || ^2.0`
+**2** versions archived · Latest: [`v1.0.1`](https://github.com/flarchive/ravenriptide-default-user-bio/tree/archive/v1.0.1) · License: `MIT` · Flarum: `^1.8 || ^2.0`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| — | — | — | — |
+| `v1.0.0` | 2027-01-01 | `^1.8 || ^2.0` | [Browse](https://github.com/flarchive/ravenriptide-default-user-bio/tree/archive/v1.0.0) |
+| `v1.0.1` | 2027-01-01 | `^1.8 || ^2.0` | [Browse](https://github.com/flarchive/ravenriptide-default-user-bio/tree/archive/v1.0.1) |
 
 Catalog entry: [packages/ravenriptide-default-user-bio.json](https://github.com/flarchive/archive-index/blob/main/packages/ravenriptide-default-user-bio.json)
 
